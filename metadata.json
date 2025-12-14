@@ -1,0 +1,8 @@
+{
+  "name": "ProfitKu AI",
+  "description": "Business Suite for Culinary SMEs (UMKM) powered by Gemini AI. Includes HPP Calculator, Smart Pricing, and AI Image Generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
